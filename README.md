@@ -46,29 +46,17 @@ After that past the css code from the @jelly.css file.
 
 ***Mobile :***
 
- - Login Page : 
+ - Login Page & Home Page : 
 
-<img width="380" height="800" alt="image" src="https://github.com/user-attachments/assets/7f6ed449-4217-4173-b7b2-d8e795ae4621" />
+<img width="380" height="800" alt="image" src="https://github.com/user-attachments/assets/7f6ed449-4217-4173-b7b2-d8e795ae4621" /> <img width="380" height="800" alt="image" src="https://github.com/user-attachments/assets/ff98c365-321c-4e67-9624-dde599c8c78e" />
 
- - Home Page : 
+ - Settings Page & Shows Page : 
 
-<img width="380" height="800" alt="image" src="https://github.com/user-attachments/assets/ff98c365-321c-4e67-9624-dde599c8c78e" />
+<img width="380" height="800" alt="image" src="https://github.com/user-attachments/assets/7f6ed449-4217-4173-b7b2-d8e795ae4621" /> <img width="380" height="800" alt="image" src="https://github.com/user-attachments/assets/8fec2878-b752-4fc6-910b-c84b38ee7d18" />
 
- - Settings Page : 
+ - Shows Info Page & Favorites Page : 
 
-<img width="380" height="800" alt="image" src="https://github.com/user-attachments/assets/7f6ed449-4217-4173-b7b2-d8e795ae4621" />
-
- - Shows Page : 
-
-<img width="380" height="800" alt="image" src="https://github.com/user-attachments/assets/8fec2878-b752-4fc6-910b-c84b38ee7d18" />
-
- - Shows Info Page : 
-
-<img width="380" height="800" alt="image" src="https://github.com/user-attachments/assets/0ea7b2aa-2ac4-4fa7-8076-7e30b5b666c1" />
-
- - Favorites Tab : 
-
-<img width="380" height="800" alt="image" src="https://github.com/user-attachments/assets/22ebe58a-cc4b-4174-9b16-d74a0d4da7a0" />
+<img width="380" height="800" alt="image" src="https://github.com/user-attachments/assets/0ea7b2aa-2ac4-4fa7-8076-7e30b5b666c1" /> <img width="380" height="800" alt="image" src="https://github.com/user-attachments/assets/22ebe58a-cc4b-4174-9b16-d74a0d4da7a0" />
 
 ---
 
@@ -132,3 +120,9 @@ THIN CLOUD :
  - CMYK: 5%, 0%, 2%, 13%
 
  > _I didn't use all the colors there but that is the main palette_
+
+# Important Information : 
+
+This is not the final version of the theme, this is just the first version of it, I am planning in the future to add some extra edits to it, Especially for the mobile version of the theme, it has a lot of problems in the shows info page, and the cover is not showing ether, Besides that the theme is really usable for me. 
+I don't have a TV for now so i don't know the state of the theme on it, I would love fo someone to test it and fix any problem sense i am not that great at css. 
+Anyway i hope you like this theme, make sure to hit that star button for the theme to reach more people.
